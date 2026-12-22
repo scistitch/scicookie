@@ -48,7 +48,7 @@ mkdocstrings = { version = ">=1", extras = ["python"] }
 mkdocs-macros-plugin = ">=1.5.0"
 mkdocs-gen-files = ">=0.6.0"
 pymdown-extensions = ">=9.5"
-makim = "1.27.0"
+makim = "1.29.0"
 pexpect = ">=4.9.0"
 ensureconda = ">=1.4"
 
