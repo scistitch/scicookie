@@ -168,7 +168,9 @@ def make_questions(questions: dict[str, Any]) -> dict[str, str]:
             + "):"
             + Fore.RESET
         )
-        print(Fore.BLUE + ">> HELP: " + question["help"] + Fore.RESET)
+        help_text = question.get("help")
+        if help_text:
+            print(Fore.BLUE + ">> HELP: " + help_text + Fore.RESET)
         answer = inquirer.prompt([question_obj])
 
         # note: if answer is none, it means that the user cancelled
