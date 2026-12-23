@@ -203,6 +203,7 @@ use_tools:
     - isort
     - make
     - makim
+    - nox
     - mccabe
     - mypy
     - pre-commit

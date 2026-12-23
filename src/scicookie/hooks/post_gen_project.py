@@ -45,6 +45,7 @@ USE_CLI = {{ cookiecutter.command_line_interface != "None" }}
 USE_CONDA = {{ cookiecutter.use_conda == "yes" }}
 USE_MAKE = {{ cookiecutter.use_make == "yes" }}
 USE_MAKIM = {{ cookiecutter.use_makim == "yes" }}
+USE_NOX = {{ cookiecutter.use_nox == "yes" }}
 USE_MYPY = {{ cookiecutter.use_mypy == "yes" }}
 USE_PRETTIER = {{ cookiecutter.use_prettier == "yes" }}
 USE_PRE_COMMIT = {{ cookiecutter.use_pre_commit == "yes" }}
@@ -165,6 +166,9 @@ def clean_up_automation():
 
     if not USE_MAKIM:
         remove_project_file(".makim.yaml")
+
+    if not USE_NOX:
+        remove_project_file("noxfile.py")
 
 def clean_up_docs():
     move_selected_doc_dir()
